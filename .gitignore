@@ -1,0 +1,9 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Node modules (future use)
+node_modules/
